@@ -1,7 +1,7 @@
 # Seeding a Genetic Algorithm with Previous Schedules for Weekly Staff Scheduling
 
 **Bachelor's thesis in Computer Science (Informatica)**, University of Verona
-**Author:** Stefano Perusi · **Advisor:** Prof. Roberto Segala · **Academic year:** 2025/2026 (defense: March 2027)
+**Author:** Stefano Perusi · **Advisor:** Prof. Roberto Segala · **Academic year:** 2025/2026
 
 📄 **[Read the thesis (PDF)](Perusi_Bachelor_Thesis.pdf)**
 
