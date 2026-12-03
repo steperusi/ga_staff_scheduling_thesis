@@ -82,5 +82,5 @@ The thesis focuses on the algorithm and the experiments, which are entirely my o
 
 ```
 Perusi_Bachelor_Thesis.pdf   the full thesis
-README.md              this page
+README.md                    this page
 ```
